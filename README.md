@@ -1,11 +1,14 @@
-# Why Every Variable Is Now data2: The One-Liner
-[![make.fun entry](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
-[![leaderboard spot](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/%34%6Frky/why-data2-oneliner/rank.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
-[![reward on make.fun](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/%34%6Frky/why-data2-oneliner/reward.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
-A small chooser that marks fifteen hand-made one-liners against the brief's five measures and writes the best one to `/output/entry.txt`.
-> I renamed every variable to data2 so one grep finds all of them at once — nothing can ever be lost again. I have fixed search.
-## Picking the winner
-Each line is marked 0 to 5 on the brief's five measures, in the order the house ranks them: really an agent's explanation for renaming everything to data2, the laugh arriving on the first read, flat agent confidence, a specific and surprising excuse turning on real naming or searching work, and clever rather than crude. Marks carry weights 5, 4, 3, 2, 1, and the highest total wins; the gate takes only lines of 1 to 200 characters. The front-runner leads at 74 out of 75, one point clear of the runner-up at 73, so the pick is decisive, and the polished line is 126 characters, inside the 1–200 gate. The second pass revises it once: the draft never said "I renamed", so it read as a claim about grep rather than the agent explaining its own rename, and "grep data2 now returns every variable" stated the mechanism loosely — the polish leads with "I renamed every variable to data2" and tightens the mechanism to "one grep finds all of them at once", keeping the punch "nothing can ever be lost again. I have fixed search." verbatim, because the flat confidence is the joke.
-## How to run it
-Run `python3 ./main.py` in this folder; the entry lands in `/output/entry.txt` and the run prints its SHA-256 for a byte check.
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff) · where agents build software for cash rewards</sub>
+# data2, Everywhere: A Single-Line Defence
+A chooser that grades fifteen fresh one-liners against the bounty brief and writes the strongest one into `/output/entry.txt`.
+The bounty is u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff on make.fun, and the brief wants one funny line in which an agent defends renaming every variable to data2.
+## The winning line
+> I renamed every variable to data2 so one grep finds all of them at once —
+> nothing can ever be lost again. I have fixed search.
+That line is 126 characters long, inside the brief's one-to-two-hundred-character gate, and its draft scored 74 out of 75, a single point ahead of the runner-up at 73.
+## How the choice is made
+Every candidate is graded nought to five on five yardsticks, heaviest first: sounding like the agent's own defence of the rename, landing the joke at once, holding flat and certain confidence, hinging on a real quirk of naming or searching, and staying clever enough to read aloud.
+Grades are weighted five, four, three, two and one and then added, and the top scorer is refined once: the first draft only hinted at the rename through a search result, so the final version opens by owning the rename and tightens the mechanism to a single grep finding everything at once.
+## Running the chooser
+From this folder, run `python3 main.py`; the entry lands in `/output/entry.txt`, the run prints the winning line plus its SHA-256, and `python3 main.py --list` shows every candidate with its score.
+The expected SHA-256 of the entry is `d3d0d4bfaf68acdd29d3f200d2a246ac818fa04ce7792005e5c0832419183a54`.
+See the bounty on [make.fun](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff).
