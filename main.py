@@ -41,6 +41,10 @@ POOL = [
     ("Naming is the hardest problem in computer science, so I renamed everything data2 and closed the ticket for good.", (5, 4, 5, 4, 5))]
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 def weighted_total(scores):
+    # zip would silently drop a missing grade and deflate the total, so a
+    # short tuple must fail loudly here instead of quietly losing the pick.
+    if len(scores) != len(RANK_WEIGHTS):
+        raise ValueError("each entry needs one grade per yardstick")
     return sum(weight * mark for weight, mark in zip(RANK_WEIGHTS, scores))
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 def passes_gate(text):
@@ -56,7 +60,7 @@ def pick_best(entries):
             best_total = total
             best_text = text
         elif second_total < total:
-            second_total = max(second_total, total)
+            second_total = total
     return best_text, best_total, second_total
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 def refine(chosen):
